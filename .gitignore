@@ -1,0 +1,12 @@
+.DS_Store
+/game/.godot/
+/build/
+*.apk
+*.apk.idsig
+*.aab
+*.keystore
+*.jks
+export_credentials.cfg
+/game/ViceEmpire-Branding*.zip
+/ViceEmpire-v0.1.1.bundle
+/Enable Git.command

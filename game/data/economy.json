@@ -1,0 +1,7 @@
+{
+ "initial":{"balance":0,"tap":1,"passive":0},
+ "staff":[["jason","Джейсон",350,5],["lucia","Люсия",1200,12],["cal","Кэл",6000,30],["kenton","Кентон",36000,120],["brian","Брайан",210000,500]],
+ "equipment":[["bench",50,2,0],["toolbox",120,2,0],["rack",500,0,0],["packer",2400,0,12],["conveyor",5000,0,30]],
+ "rack_manual_multiplier":1.2,
+ "contract":{"id":"local_heat","orders":50,"taps_per_order":4,"reward":1500,"requires":"packer"}
+}
